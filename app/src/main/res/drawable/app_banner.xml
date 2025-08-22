@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+    
+    <!-- 背景 -->
+    <path
+        android:fillColor="#FF6200EE"
+        android:pathData="M0,0 L320,0 L320,180 L0,180 Z" />
+    
+    <!-- 电视图标 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M80,40 L240,40 L240,120 L80,120 Z" />
+    
+    <!-- 电视屏幕 -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M90,50 L230,50 L230,110 L90,110 Z" />
+    
+    <!-- 电视底座 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M140,120 L180,120 L180,140 L140,140 Z" />
+    
+    <!-- 网络图标 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M250,60 L270,60 L270,80 L250,80 Z" />
+    
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M255,65 L265,65 L265,75 L255,75 Z" />
+    
+    <!-- 文字 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M100,150 L220,150 L220,170 L100,170 Z" />
+    
+</vector>
